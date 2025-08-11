@@ -4,8 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>weatherToday</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/index.css">
+    <script src="./scripts/index.js" defer></script>
 </head>
 <body>
-    
+    <div class="wrap">
+        <header>
+            <h1>오늘의 날씨</h1>
+            <button type="button">날씨 새로고침</button>
+        </header>
+        <main>
+            <div class="city_temperature">
+                <p class="city">Seoul</p>
+                <p class="temperature">24°C</p>
+            </div>
+            <div class="img_weather">
+                <p class="weather_icon"><img src="./images/sunny_icon.png" alt=""></p>
+                <p class="weather_text">맑음</p>
+            </div>
+            <p class="weather_description">오늘의 날씨는 <em>맑음</em> 입니다.</p>
+        </main>
+    </div>
 </body>
 </html>
